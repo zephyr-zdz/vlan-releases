@@ -26,7 +26,7 @@ curl -fsSL https://github.com/zephyr-zdz/vlan-releases/releases/latest/download/
 
 ## Windows
 
-Not tested on a real machine yet. In a PowerShell that runs as administrator:
+Tried on one real machine so far. In a PowerShell that runs as administrator:
 
 ```powershell
 & ([scriptblock]::Create((irm https://github.com/zephyr-zdz/vlan-releases/releases/latest/download/install.ps1))) SERVER-KEY@vps.example.com
